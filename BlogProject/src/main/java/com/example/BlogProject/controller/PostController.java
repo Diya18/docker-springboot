@@ -28,7 +28,7 @@ private PostService service;
     @PostMapping("/posts")
     public void createPost(@RequestBody Post post)
 {
-     service.savePost(post);
+     service.savePost(post); //this is a post service
 }
 
 }
